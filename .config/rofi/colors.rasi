@@ -1,0 +1,11 @@
+* {
+    background:     #000004CC;
+    background-alt: #101014CC;
+    background-sec: #787c99CC;
+    foreground:     #acb0d0ff;
+    selected:       #acb0d0ff;
+    active:         #9BB2E8FF;
+    urgent:         #E06B74FF;
+    highlight:      rgba(120, 124, 153, 0.16);
+    color-border:   #252525FF;
+}

@@ -1,0 +1,47 @@
+[window]
+padding = { x = 35, y = 35 }
+
+[font]
+size = 8
+offset = { x = 2 , y = 1}
+normal = { family = "SpaceMono Nerd Font" }
+bold = { family = "SpaceMono Nerd Font" }
+italic = { family = "SpaceMono Nerd Font" }
+bold_italic = { family = "SpaceMono Nerd Font" }
+
+[colors.primary]
+background = "#000004"
+foreground = "#787c99"
+
+[colors.cursor]
+cursor = "#787c99"
+
+[colors.selection]
+text = "CellForeground"
+background = "#515c7e"
+
+[colors.normal]
+black = "#363b54"
+red = "#f7768e"
+green = "#41a6b5"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+magenta = "#bb9af7"
+cyan = "#7dcfff"
+white = "#787c99"
+
+[colors.bright]
+black = "#363b54"
+red = "#f7768e"
+green = "#41a6b5"
+yellow = "#e0af68"
+blue = "#7aa2f7"
+magenta = "#bb9af7"
+cyan = "#7dcfff"
+white = "#acb0d0"
+
+[keyboard]
+bindings = [
+  { key = "Up",   mods = "Control", action = "ScrollLineUp" },
+  { key = "Down", mods = "Control", action = "ScrollLineDown" }
+]

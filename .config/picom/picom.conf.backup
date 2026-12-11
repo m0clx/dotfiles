@@ -1,0 +1,96 @@
+# ==========================================
+#               Esquinas (Corners)
+# ==========================================
+corner-radius = 12;
+rounded-corners-exclude = [
+  "window_type = 'dock'",
+  "window_type = 'desktop'",
+  "class_g = 'Polybar'",
+  "class_g = 'dmenu'"
+];
+
+# ==========================================
+#               Opacidad (Opacity)
+# ==========================================
+active-opacity = 1.0;
+inactive-opacity = 0.85;
+frame-opacity = 1.0;
+inactive-opacity-override = false;
+
+# Reglas específicas de opacidad por aplicación (puedes ajustar las tuyas)
+opacity-rule = [
+  "90:class_g = 'Alacritty' && focused",
+  "80:class_g = 'Alacritty' && !focused",
+  "90:class_g = 'kitty' && focused",
+  "80:class_g = 'kitty' && !focused",
+  "90:class_g = 'vesktop'",
+  "90:name = 'Monkeytype | A minimalistic, customizable typing test — Zen Browser'",
+  "90:name = 'Dusnt'",
+  "90:class_g = 'Spotify'",
+];
+
+# ==========================================
+#               Desenfoque (Blur)
+# ==========================================
+# Requiere el backend 'glx' activado más abajo
+blur-method = "dual_kawase";
+blur-strength = 6;
+blur-background = true;
+blur-background-frame = true;
+blur-background-fixed = true;
+
+blur-background-exclude = [
+  "class_g = 'slop'" # Para que herramientas como maim (capturas) funcionen bien
+];
+
+# ==========================================
+#               Animaciones (Fading)
+# ==========================================
+fading = true;
+fade-in-step = 0.03;
+fade-out-step = 0.03;
+fade-delta = 5;
+
+fade-exclude = [];
+
+# ==========================================
+#       Configuración General / Backend
+# ==========================================
+backend = "glx";
+vsync = true;
+mark-wmwin-focused = true;
+mark-ovredir-focused = true;
+detect-rounded-corners = true;
+detect-client-opacity = true;
+use-ewmh-active-win = true;
+detect-transient = true;
+use-damage = true;
+log-level = "warn";
+
+wintypes:
+{
+  tooltip = { fade = true; shadow = true; opacity = 0.9; focus = true; full-shadow = false; };
+  dock = { shadow = false; clip-shadow-above = true; }
+  dnd = { shadow = false; }
+  popup_menu = { opacity = 0.9; }
+  dropdown_menu = { opacity = 0.9; }
+};
+
+# ==========================================
+#               Animaciones (FT-Labs)
+# ==========================================
+animations = true;
+
+# Físicas de la animación (ajusta estos valores a tu gusto)
+animation-stiffness = 150.0;
+animation-dampening = 20.0;
+animation-clamping = true;
+animation-mass = 1.0;
+
+# Tipos de animaciones para diferentes acciones
+# Opciones disponibles: slide-up, slide-down, slide-left, slide-right, squeeze, squeeze-bottom, zoom
+animation-for-open-window = "zoom";
+animation-for-unmap-window = "zoom";
+animation-for-workspace-switch-in = "slide-down";
+animation-for-workspace-switch-out = "zoom";
+animation-for-transient-window = "slide-up";

@@ -1,0 +1,93 @@
+configuration {
+    modi: "drun,run,window";
+    show-icons: false;
+    terminal: "kitty";
+    font: "SpaceMono Nerd Font Propo 8";
+    display-drun: "";
+    display-run: "";
+    display-window: "";
+}
+
+@theme "colors.rasi"
+
+window {
+    width: 500px;
+    border: 2px;
+    border-color: @background;
+    border-radius: 12px;
+    background-color: @background;
+    padding: 20px;
+}
+
+mainbox {
+    children: [inputbar, listview];
+    background-color: transparent;
+    spacing: 16px;
+}
+
+inputbar {
+    children: [entry];
+    background-color: @background;
+    padding: 12px 16px;
+    border-radius: 12px;
+}
+
+prompt {
+    enabled: false;
+}
+
+entry {
+    background-color: transparent;
+    text-color: @foreground;
+    placeholder: "Search...";
+    placeholder-color: @background-sec;
+}
+
+listview {
+    lines: 8;
+    columns: 1;
+    background-color: transparent;
+    spacing: 4px;
+    scrollbar: false;
+}
+
+element {
+    padding: 10px 16px;
+    border-radius: 12px;
+    spacing: 8px;
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @foreground;
+}
+
+element selected.normal {
+    background-color: @background-alt;
+    text-color: @selected;
+}
+
+element-text {
+    background-color: inherit;
+    text-color: inherit;
+    expand: true;
+    highlight: @active;
+}
+
+element-text normal normal {
+    text-color: @foreground;
+}
+
+element-text selected normal {
+    text-color: @foreground;
+}
+
+element-text urgent {
+    text-color: @urgent;
+}
+
+element urgent {
+    text-color: @urgent;
+}
